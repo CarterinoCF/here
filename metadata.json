@@ -1,0 +1,6 @@
+{
+  "name": "Handy AI Motion Dashboard",
+  "description": "Advanced multimodal AI companion dashboard with local LLM, TTS, and hardware synchronization.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["Multimodal Chat", "Hardware Sync", "Vision Integration"]
+}
